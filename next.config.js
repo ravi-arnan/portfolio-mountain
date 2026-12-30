@@ -3,6 +3,9 @@ const nextConfig = {
   reactStrictMode: true,
   transpilePackages: ["three"],
   devIndicators: false,
+  images: {
+    unoptimized: true,
+  },
   async redirects() {
     return [
       { source: "/projects", destination: "/work", permanent: true },
